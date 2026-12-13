@@ -28,6 +28,7 @@ hello-tool/
 ├─ app.py                     # 主程序
 ├─ tests/test_app.py          # 自动测试
 ├─ build.ps1                  # 本地一键编译
+├─ release.ps1                # 一键发版（打标签 + 推送）
 ├─ .github/workflows/build.yml# 云端自动编译 + 发布
 ├─ .gitignore
 ├─ LICENSE
@@ -62,6 +63,7 @@ hello-tool/
 
 1. 确认代码已经 Push 到 GitHub。
 2. 打一个版本标签，例如 `v0.1.0`：
+   - 最简单：在项目目录运行 `.\release.ps1 0.1.0`（自动推送 main 和标签）。
    - 图形界面：GitHub Desktop → 左侧 **History** → 右键最新提交 → **Create Tag…** → 输入 `v0.1.0` → 然后 **Push origin**（标签会一起推上去）。
    - 或命令行：`git tag v0.1.0`，然后 `git push origin v0.1.0`。
 3. 推送标签后，GitHub Actions 会自动：
