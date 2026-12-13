@@ -89,3 +89,14 @@ code C:\Users\温雪汉\source\repos\hello-tool
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
+
+## 新建项目（自动化）
+
+这台电脑上已经准备好一个模板仓库。以后新建项目：
+
+1. 双击桌面上的 **「新建 GitHub 项目」**
+2. 输入项目名称，回车
+3. 脚本会自动完成：复制模板 → 替换项目名 → 初始化 Git → 创建 GitHub 仓库 → 推送 → 打开 VS Code 和 GitHub Desktop
+
+脚本位置：`C:\Users\温雪汉\bin\new-github-project.ps1`
+
