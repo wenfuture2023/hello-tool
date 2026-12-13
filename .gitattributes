@@ -1,0 +1,10 @@
+# 统一换行符，避免 Windows / Linux 之间来回改动
+* text=auto
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
